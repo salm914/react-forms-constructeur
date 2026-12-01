@@ -1,0 +1,71 @@
+{
+  "name": "react-forms-constructeur",
+  "version": "0.1.0",
+  "description": "A reusable multi-step form wizard for React.",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./style.css": "./dist/style.css"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "scripts": {
+    "build": "vite build && tsc -p tsconfig.build.json",
+    "prepublishOnly": "npm run build",
+    "test": "vitest run --environment jsdom"
+  },
+  "keywords": [
+    "react",
+    "form",
+    "forms",
+    "wizard",
+    "form-wizard",
+    "multi-step",
+    "stepper",
+    "redux"
+  ],
+  "author": "Salman Shaikh",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@reduxjs/toolkit": "^2.15.0"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18",
+    "react-redux": ">=8"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^8.0.0",
+    "@testing-library/react": "^16.3.3",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "jsdom": "^29.1.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-redux": "^9.3.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.8",
+    "vitest": "^5.1.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/your-username/react-forms-constructeur.git"
+  },
+  "homepage": "https://github.com/your-username/react-forms-constructeur#readme",
+  "bugs": {
+    "url": "https://github.com/your-username/react-forms-constructeur/issues"
+  }
+}
