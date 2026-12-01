@@ -62,10 +62,10 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/your-username/react-forms-constructeur.git"
+    "url": "git+https://github.com/salm914/react-forms-constructeur.git"
   },
-  "homepage": "https://github.com/your-username/react-forms-constructeur#readme",
+  "homepage": "https://github.com/salm914/react-forms-constructeur#readme",
   "bugs": {
-    "url": "https://github.com/your-username/react-forms-constructeur/issues"
+    "url": "https://github.com/salm914/react-forms-constructeur/issues"
   }
 }
