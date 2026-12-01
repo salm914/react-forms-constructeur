@@ -1,9 +1,9 @@
-export { WizardProvider } from './context/wizardProvider'
-export type { WizardProviderProps } from './context/wizardProvider'
-export { ParentComponents } from './component/parentComponent'
+export { WizardProvider } from './context/wizardProvider.js'
+export type { WizardProviderProps } from './context/wizardProvider.js'
+export { ParentComponents } from './component/parentComponent.js'
 export type {
     ParentComponentsProps,
     WizardStep,
     WizardStepRenderProps,
-} from './store/wizardTypes'
-export type { WizardState } from './store/wizardTypes'
+} from './store/wizardTypes.js'
+export type { WizardState } from './store/wizardTypes.js'

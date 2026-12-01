@@ -1,11 +1,13 @@
 import { configureStore } from '@reduxjs/toolkit'
-import { wizardSlice } from './wizardSlice'
+import { wizardSlice } from './wizardSlice.js'
 
 export function createWizardStore() {
     return configureStore({
         reducer: {
             wizard: wizardSlice.reducer,
         },
+        middleware: (getDefaultMiddleware) =>
+            getDefaultMiddleware({ serializableCheck: false }),
     })
 }
 

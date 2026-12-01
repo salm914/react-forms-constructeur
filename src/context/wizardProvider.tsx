@@ -1,6 +1,6 @@
 import { useState, type ReactNode } from 'react'
 import { Provider } from 'react-redux'
-import { createWizardStore } from '../store/wizardStore'
+import { createWizardStore } from '../store/wizardStore.js'
 
 export interface WizardProviderProps {
     children: ReactNode

@@ -10,9 +10,9 @@ import {
     setSubmitting,
     setSubmitError,
     setTotalSteps,
-} from '../store/wizardSlice'
-import type { WizardRootState, WizardDispatch } from '../store/wizardStore'
-import type { ParentComponentsProps } from '../store/wizardTypes'
+} from '../store/wizardSlice.js'
+import type { WizardRootState, WizardDispatch } from '../store/wizardStore.js'
+import type { ParentComponentsProps } from '../store/wizardTypes.js'
 
 export function ParentComponents({
     steps,
@@ -58,6 +58,7 @@ export function ParentComponents({
 
     const handleSubmit = async (event: FormEvent<HTMLFormElement>) => {
         event.preventDefault()
+        if (isSubmitting) return
         if (!isLastStep) {
             dispatch(goToNextStep(wizardId))
             return
