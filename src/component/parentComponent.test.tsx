@@ -1,8 +1,8 @@
 import { fireEvent, render, screen, waitFor } from '@testing-library/react'
 import { describe, expect, it, vi } from 'vitest'
-import { WizardProvider } from '../context/wizardProvider'
-import { ParentComponents } from './parentComponent'
-import type { WizardStep } from '../store/wizardTypes'
+import { WizardProvider } from '../context/wizardProvider.js'
+import { ParentComponents } from './parentComponent.js'
+import type { WizardStep } from '../store/wizardTypes.js'
 
 const steps: WizardStep[] = [
     {

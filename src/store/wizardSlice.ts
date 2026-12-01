@@ -1,5 +1,5 @@
 import { createSlice, type PayloadAction } from '@reduxjs/toolkit'
-import type { WizardState } from './wizardTypes'
+import type { WizardState } from './wizardTypes.js'
 
 export type WizardRegistry = Record<string, WizardState>
 

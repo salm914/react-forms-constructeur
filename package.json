@@ -4,12 +4,17 @@
   "description": "A reusable multi-step form wizard for React.",
   "main": "./dist/index.cjs",
   "module": "./dist/index.js",
-  "types": "./dist/index.d.ts",
+  "types": "./dist/types/index.d.ts",
   "exports": {
     ".": {
-      "types": "./dist/index.d.ts",
-      "import": "./dist/index.js",
-      "require": "./dist/index.cjs"
+      "import": {
+        "types": "./dist/types/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/types-cjs/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
     },
     "./style.css": "./dist/style.css"
   },
@@ -21,9 +26,10 @@
     "**/*.css"
   ],
   "scripts": {
-    "build": "vite build && tsc -p tsconfig.build.json",
+    "build": "vite build && tsc -p tsconfig.build.json && node scripts/make-cts.mjs",
     "prepublishOnly": "npm run build",
-    "test": "vitest run --environment jsdom"
+    "test": "vitest run --environment jsdom",
+    "typecheck": "tsc -p tsconfig.build.json --noEmit"
   },
   "keywords": [
     "react",
@@ -67,5 +73,8 @@
   "homepage": "https://github.com/salm914/react-forms-constructeur#readme",
   "bugs": {
     "url": "https://github.com/salm914/react-forms-constructeur/issues"
+  },
+  "engines": {
+    "node": ">=18"
   }
 }
