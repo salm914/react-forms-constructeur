@@ -2,7 +2,7 @@
 # React Form Wizard
 
 [![npm version](https://img.shields.io/npm/v/react-forms-constructeur.svg)](https://www.npmjs.com/package/react-forms-constructeur)
-[![npm downloads](https://img.shields.io/npm/dm/react-forms-constructeur.svg)](https://www.npmjs.com/package/react-forms-constructeur)
+[![npm downloads](https://img.shields.io/npm/dt/react-forms-constructeur.svg)](https://www.npmjs.com/package/react-forms-constructeur)
 [![license](https://img.shields.io/npm/l/react-forms-constructeur.svg)](https://github.com/salm914/react-forms-constructeur/blob/main/LICENSE)
 
 A reusable, multi-step form wizard for React. Each `ParentComponents` instance
